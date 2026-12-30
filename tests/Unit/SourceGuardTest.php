@@ -15,7 +15,8 @@ final class SourceGuardTest extends TestCase
 	private const FILES = ['index.php', 'api.php', 'file.php', 'auth.php', 'auth_functions.php', 'functions.php', 'defaults.php', 'config.sample.php', 'src/PageStore.php', 'src/UploadReferences.php', 'src/Note.php',
 		'src/Html.php', 'src/Template.php', 'src/Changes.php', 'src/ChangeResult.php', 'src/Uploads.php', 'src/UploadResponse.php', 'src/Lists.php', 'src/LineDiff.php', 'src/Git.php', 'src/GitResult.php', 'src/History.php', 'src/HistoryViews.php', 'src/Highlighter.php',
 		'webauth/webauth.php', 'webauth/src/ClientAddress.php', 'webauth/src/Csrf.php', 'webauth/src/Https.php', 'webauth/src/Ip.php',
-		'webauth/src/LoginThrottle.php', 'webauth/src/Password.php', 'webauth/src/ServerAuth.php', 'webauth/src/Session.php'];
+		'webauth/src/LoginThrottle.php', 'webauth/src/Password.php', 'webauth/src/ServerAuth.php', 'webauth/src/Session.php',
+		'webauth/src/Jwt.php', 'webauth/src/JwtKeyNotFound.php', 'webauth/src/Oidc.php', 'webauth/src/OidcException.php'];
 
 	/** Functions which run code or commands, or are otherwise dangerous with user input */
 	private const FORBIDDEN_FUNCTIONS = [
